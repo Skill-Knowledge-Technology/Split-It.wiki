@@ -18,4 +18,4 @@
 
 * react-materialize is to allow certain functions to happen and serves as a replacement for jquery.
 
-* react-html5-camera-photo if for the camera to show.
+* react-html5-camera-photo is for the camera to show and to perform certain actions on it.
