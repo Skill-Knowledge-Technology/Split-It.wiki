@@ -5,7 +5,9 @@ model for group payment process. Initiated by a user. Other users join.
 ### Properties
 <ul>
 <li>ID</li>
+<li>status - paid or unpaid</li>
 <li>date</li>
+<li>location - default as NULL</li>
 <li>total</li>
 </ul>
 
