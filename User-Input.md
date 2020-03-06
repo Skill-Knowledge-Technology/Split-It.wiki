@@ -16,6 +16,10 @@
 * Obtain Number of Items Ordered
 
 ### 3. Step 3 [Detailed Split]:
+* Names of People
+Ex: Steve and Josh
+
+### 4. Step 4 [Detailed Split]:
 * 2 Column List
 <br> * Items Name
 <br> * Price
@@ -33,10 +37,6 @@ Total = $14 <br>
 Tax = $3 <br>
 
 System Will Calculate %Tax Using That and Assign to Each Item Appropriately
-
-### 4. Step 4 [Detailed Split]:
-* Names of People
-Ex: Steve and Josh
 
 ### 5. Step 5 [Detailed Split]:
 * Click and Drag People Into a Box's With Associated Food
