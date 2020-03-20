@@ -6,8 +6,6 @@
 
 * jsonwebtoken is A JSON web token, or JWT for short, is a standardized, optionally validated and/or encrypted container format that is used to securely transfer information between two parties.
 
-* express-validator is a set of express.js middleware that wraps validator.js and sanitizer functions.
-
 **Frontend**
 
 * google-maps-react is for google maps, given an API key, a map would show up. Includes other functionalities on map as well.
