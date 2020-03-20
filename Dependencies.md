@@ -6,9 +6,7 @@
 
 * jsonwebtoken is A JSON web token, or JWT for short, is a standardized, optionally validated and/or encrypted container format that is used to securely transfer information between two parties.
 
-* passport is an authentication middlware for NodeJS
-
-* passport-jwt lets you authenticate endpoints using a JSON web token. It is intended to be used to secure RESTful endpoints without sessions.
+* express-validator is a set of express.js middleware that wraps validator.js and sanitizer functions.
 
 **Frontend**
 
