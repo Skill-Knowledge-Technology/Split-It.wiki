@@ -6,6 +6,7 @@
 <li>name</li>
 <li>email</li>
 <li>password</li>
+<li>phone number</li>
 <li>balance (to be added)</li>
 </ul>
 
