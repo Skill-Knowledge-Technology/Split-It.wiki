@@ -3,10 +3,10 @@
 ### Properties
 <ul> 
 <li>ID</li>
-<li>name</li>
-<li>email</li>
-<li>password</li>
-<li>phone number</li>
+<li>name - Made In Register, Accessed through Profile</li>
+<li>email - Made In Register, Accessed through Profile</li>
+<li>password - Made In Register</li>
+<li>phone number - Made/Accessed through Profile</li>
 <li>balance (to be added)</li>
 </ul>
 
