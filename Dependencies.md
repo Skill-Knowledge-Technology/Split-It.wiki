@@ -13,5 +13,3 @@
 * materialize-css is for materializecss and to use it's clean css functions.
 
 * react-materialize is to allow certain functions to happen and serves as a replacement for jquery.
-
-* react-html5-camera-photo is for the camera to show and to perform certain actions on it.
