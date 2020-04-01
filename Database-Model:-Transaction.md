@@ -9,6 +9,7 @@ model for group payment process. Initiated by a user. Other users join.
 <li>date</li>
 <li>location - default as NULL</li>
 <li>total</li>
+<li>participants - an array of id's representing users that are participating in a transaction</li>
 </ul>
 
 
