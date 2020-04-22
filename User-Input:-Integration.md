@@ -35,6 +35,7 @@
 * This is used for Detailed Split.
 * Is in a form of an array consisting of certain properties.
 <br> * number - An unique ID to keep track of the order value.
+<br> * quantity - The quantity of each individual order.
 <br> * order - The name of each individual order.
 <br> * cost - The cost of each individual order.
 <br> * association - Who is associated with this order.
