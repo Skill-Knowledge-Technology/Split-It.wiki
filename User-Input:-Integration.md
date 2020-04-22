@@ -38,4 +38,5 @@
 <br> * quantity - The quantity of each individual order.
 <br> * order - The name of each individual order.
 <br> * cost - The cost of each individual order.
+<br> * total - The quantity * cost = total.
 <br> * association - Who is associated with this order.
