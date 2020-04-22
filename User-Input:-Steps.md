@@ -20,7 +20,8 @@
 Ex: Steve and Josh
 
 ### 4. Step 4 [Detailed Split]:
-* 2 Column List
+* 3 Column List
+<br> * Items Quantity
 <br> * Items Name
 <br> * Price
 
