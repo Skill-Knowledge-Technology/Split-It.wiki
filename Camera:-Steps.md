@@ -6,7 +6,7 @@
 <br> * Items Quantity
 <br> * Items Name
 <br> * Price
-* Show Subtotal, Tax, and Total
+* Show Subtotal, Tax, and Total<br>
 Ex: Steak = $10 <br>
 Rice = $4 <br>
 Total = $14 <br>
