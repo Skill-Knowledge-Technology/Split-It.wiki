@@ -1,0 +1,37 @@
+### 1. Step 1:
+* Insert Image Through Camera or Gallery
+
+### 2. Step 2:
+* 3 Column List
+<br> * Items Quantity
+<br> * Items Name
+<br> * Price
+* Show Subtotal, Tax, and Total
+Ex: Steak = $10 <br>
+Rice = $4 <br>
+Total = $14 <br>
+Tax = $3 <br>
+System Will Calculate %Tax Using That and Assign to Each Item Appropriately
+
+### 3. Step 3:
+* Names of People
+Ex: Steve and Josh
+
+### 4. Step 4:
+* Click and Drag People Into a Box's With Associated Food
+* Give Appropriate Percentages of People Per Food
+
+Ex: Steak -> Steve (100%) <br>
+Rice -> Steve (50%), Josh (50%)
+
+### 5. Step 5:
+* Calculate by Using Cost of Food and Percentage and Tax Per Person For Individual Prices
+
+Ex: Steak($10 + $2(tax)) -> Steve(100%)) = $12 <br>
+Rice ($4 + $1(tax)) -> Steve (50%) = $2.50, Josh (50%) = $2.50
+
+### 6. Step 6:
+* Display Individual Prices
+
+Ex: Steve $14.50 <br>
+Josh = $2.50
