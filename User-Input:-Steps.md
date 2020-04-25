@@ -16,25 +16,16 @@
 <br> * Items Quantity
 <br> * Items Name
 <br> * Price
-
-* Displays Total and Allows Input of Tax
-
-Ex: Steak = $10 + $2 Tax <br>
-Rice = $4 + $1 Tax <br>
-Total = $17 <br>
-Tax = $0 <br>
-OR <br>
+* Show Subtotal, Tax, and Total<br>
 Ex: Steak = $10 <br>
 Rice = $4 <br>
 Total = $14 <br>
 Tax = $3 <br>
-
 System Will Calculate %Tax Using That and Assign to Each Item Appropriately
 
 ### 3. Step 3 [Detailed Split]:
 * Names of People
 Ex: Steve and Josh
-
 
 ### 4. Step 4 [Detailed Split]:
 * Click and Drag People Into a Box's With Associated Food
@@ -51,6 +42,7 @@ Rice ($4 + $1(tax)) -> Steve (50%) = $2.50, Josh (50%) = $2.50
 
 ### 6. Step 6 [Detailed Split]:
 * Display Individual Prices
+* Show Subtotal, Tax, and Total<br>
 
 Ex: Steve $14.50 <br>
 Josh = $2.50
