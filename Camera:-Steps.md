@@ -32,6 +32,7 @@ Rice ($4 + $1(tax)) -> Steve (50%) = $2.50, Josh (50%) = $2.50
 
 ### 6. Step 6:
 * Display Individual Prices
+* Show Subtotal, Tax, and Total<br>
 
 Ex: Steve $14.50 <br>
 Josh = $2.50
