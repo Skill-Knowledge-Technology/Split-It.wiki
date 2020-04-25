@@ -1,5 +1,9 @@
 **Backend**
 
+* helmet is used for security.
+
+*heroku-ssl-redirect is used for heroku to redirect to https instead of http.
+
 * bcrypt is a library used to hash and unhash passwords because we don't want to directly save the password into the database.
 
 * express-validator is a middleware used to validate any information when the user submits data from the frontend and you want the validate the information before it is saved to the database.
