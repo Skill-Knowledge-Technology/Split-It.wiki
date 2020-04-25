@@ -12,14 +12,6 @@
 
 ***
 ### 2. Step 2 [Detailed Split]:
-* Obtain Number of People
-* Obtain Number of Items Ordered
-
-### 3. Step 3 [Detailed Split]:
-* Names of People
-Ex: Steve and Josh
-
-### 4. Step 4 [Detailed Split]:
 * 3 Column List
 <br> * Items Quantity
 <br> * Items Name
@@ -39,20 +31,25 @@ Tax = $3 <br>
 
 System Will Calculate %Tax Using That and Assign to Each Item Appropriately
 
-### 5. Step 5 [Detailed Split]:
+### 3. Step 3 [Detailed Split]:
+* Names of People
+Ex: Steve and Josh
+
+
+### 4. Step 4 [Detailed Split]:
 * Click and Drag People Into a Box's With Associated Food
 * Give Appropriate Percentages of People Per Food
 
 Ex: Steak -> Steve (100%) <br>
 Rice -> Steve (50%), Josh (50%)
 
-### 6. Step 6 [Detailed Split]:
+### 5. Step 5 [Detailed Split]:
 * Calculate by Using Cost of Food and Percentage and Tax Per Person For Individual Prices
 
 Ex: Steak($10 + $2(tax)) -> Steve(100%)) = $12 <br>
 Rice ($4 + $1(tax)) -> Steve (50%) = $2.50, Josh (50%) = $2.50
 
-### 7. Step 7 [Detailed Split]:
+### 6. Step 6 [Detailed Split]:
 * Display Individual Prices
 
 Ex: Steve $14.50 <br>
