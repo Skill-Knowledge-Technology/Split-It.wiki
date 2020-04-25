@@ -13,3 +13,5 @@
 * materialize-css is for materializecss and to use it's clean css functions.
 
 * react-materialize is to allow certain functions to happen and serves as a replacement for jquery.
+
+* tesseract.js is to obtain a text version of an image.
