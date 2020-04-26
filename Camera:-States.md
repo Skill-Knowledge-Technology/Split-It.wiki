@@ -33,6 +33,8 @@
 * Is in a form of an array consisting of certain properties.
 <br> * number - An unique ID to keep track of the person value.
 <br> * name - The name of each individual person.
+<br> * check - If this user needs to be checked in the database.
+<br> * found - If this user is found in the database.
 <br> * subtotal - The subtotal this individual person has to pay, default at 0.
 <br> * tax - The tax this individual person has to pay, default at 0.
 <br> * total - The total this individual person has to pay, default at 0.
