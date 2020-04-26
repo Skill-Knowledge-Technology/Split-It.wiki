@@ -88,42 +88,54 @@
 * If there is no name of a user, it is automatically filled in.
 * Changes the state.
 
-## 23. removeNameSpecificRow
+## 23. changeCheck
+* Changes the checkbox of a user.
+* Changes the state.
+
+## 24. userSearch
+* Searches for the user inside the database.
+* Changes the state.
+
+## 25. checkUsers
+* Checks to see if the users are all found inside the database.
+* Results a boolean expression.
+
+## 26. removeNameSpecificRow
 * Removes a user.
 * Changes the state.
 
-## 24. addNameRow
+## 27. addNameRow
 * Add a user.
 * Changes the state.
 
-## 25. changeAssociation
+## 28. changeAssociation
 * Changes the association of an order.
 * Changes the state.
 
-## 26. checkAssociation
+## 29. checkAssociation
 * Check to see if the association of an order is blank.
 * Results a boolean expression
 
-## 27. resetAssociation
+## 30. resetAssociation
 * It resets the association of an order.
 * Changes the state.
 
-## 28. setNameSubtotal
+## 31. setNameSubtotal
 * It sets the subtotal for each user. It uses the association and cost of the order.
 * Changes the state.
 
-## 29. setNamePayment
+## 32. setNamePayment
 * It sets the tax and total for each user. It uses the subtotal and tax percentages.
 * Changes the state.
 
-## 30. resetNamePayment
+## 33. resetNamePayment
 * It resets the subtotal, tax, and total for each user.
 * Changes the state.
 
-## 31. setNameTotal
+## 34. setNameTotal
 * It creates a new user that contains the subtotal, tax, and total of all the users.
 * Changes the state.
 
-## 32. resetNameTotal
+## 35. resetNameTotal
 * It removes the new user that contains the subtotal, tax, and total of all the users.
 * Changes the state.
